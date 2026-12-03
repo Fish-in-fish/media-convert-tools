@@ -3,11 +3,7 @@ __pycache__/
 *.py[cod]
 *.egg-info/
 
-# 二进制工具（请自行从 nilaoda/av3a_decoder 下载）
-tools/av3a_decoder.exe
-
-# 临时文件
+# 临时/缓存文件
 *.tmp
 *.m4s
 *.wav
-*.av3a
