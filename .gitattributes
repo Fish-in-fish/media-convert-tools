@@ -1,0 +1,6 @@
+# 统一换行符，避免 Windows 上 CRLF/LF 混用
+* text=auto
+
+# 脚本文件用 LF，方便在 Linux/macOS 直接跑
+*.py text eol=lf
+*.md text eol=lf
